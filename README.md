@@ -1,10 +1,10 @@
 # Godswill Sunday
 
-IT Support Specialist & Software Builder — Toronto, Canada
+IT Support Specialist & SaaS Builder — Toronto, Canada
 
 Technical Support at Commerceorg Inc., where I am building Creator Finder, an AI agent that helps brands discover creators and run outreach.
 
-Background: computer sales and service bench — hardware diagnostics, configuration, testing and repair (ETS Computers, Lagos, 2022–2025). Today my work spans IT support, software building, and social and community operations.
+Background: computer sales and service bench — hardware diagnostics, configuration, testing and repair (ETS Computers, Aba, 2019–2022). Today my work spans IT support, SaaS building, and social and community operations.
 
 Portfolio: https://wired-soul.github.io/
 
